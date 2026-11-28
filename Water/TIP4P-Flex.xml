@@ -2,7 +2,7 @@
 <!DOCTYPE alexandria_chemistry.dtd PUBLIC "alexandria_chemistry.dtd" "alexandria_chemistry.dtd">
 <alexandria_chemistry>
   <option key="reference" value="doi:10.1016/S0009-2614(03)00526-8"/>
-  <version checksum="5dd4b71c3ab6f511897cf10a64b25a34" timestamp="2026-11-28 14:35:36"/>
+  <version checksum="917691487df9e1fad31bf2493500c7d8" timestamp="2026-11-28 17:32:15"/>
   <particletypes>
     <option key="chargedistribution" value="Point"/>
     <option key="epsilonr" value="1"/>
@@ -82,10 +82,10 @@
     </parameterlist>
   </interaction>
   <interaction type="POLARIZATION" function="POLARIZATION" canswap="true"/>
-  <interaction type="VSITE3" function="VSITE3" canswap="false">
+  <interaction type="VSITE3FD" function="VSITE3FD" canswap="false">
     <parameterlist identifier="h_b~ow_b~h_b!v3bw">
-      <parameter type="vs3a" unit="" value="0.128012065" uncertainty="0" minimum="-0.128012065" maximum="0.128012065" ntrain="0" mutability="Fixed" nonnegative="no"/>
-      <parameter type="vs3b" unit="" value="0.128012065" uncertainty="0" minimum="-0.128012065" maximum="0.128012065" ntrain="12" mutability="Fixed" nonnegative="no"/>
+      <parameter type="vs3fd_a" unit="" value="1" uncertainty="0" minimum="1" maximum="1" ntrain="0" mutability="Fixed" nonnegative="no"/>
+      <parameter type="vs3fd_b" unit="" value="0.015" uncertainty="0" minimum="0.015" maximum="0.015" ntrain="0" mutability="Fixed" nonnegative="no"/>
     </parameterlist>
   </interaction>
   <interaction type="ELECTRONEGATIVITYEQUALIZATION" function="" canswap="true">
