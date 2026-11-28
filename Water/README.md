@@ -58,6 +58,12 @@ The references of the force fields in this directory.
 
 - Francesco Paesani, Wei Zhang, David A. Case, Thomas E. Cheatham and Gregory A. Voth, "An accurate and simple quantum model for liquid water", *The Journal of Chemical Physics* **125**, page 184507 (2006). [doi:10.1063/1.2386157](https://doi.org/10.1063/1.2386157)
 
+## q-TIP4P-F
+
+`q-TIP4P-F.xml`: Flexible four-site model for simulations with quantum nuclei (path integrals), with the quartic expansion of a Morse potential for the bonds and the intermolecular parameters of TIP4P/2005.
+
+- Scott Habershon, Thomas E. Markland and David E. Manolopoulos, "Competing quantum effects in the dynamics of a flexible water model", *The Journal of Chemical Physics* **131**, page 024501 (2009). [doi:10.1063/1.3167790](https://doi.org/10.1063/1.3167790)
+
 ## SPC
 
 `SPC.xml`: Rigid three-site simple point charge model.
@@ -87,6 +93,12 @@ The references of the force fields in this directory.
 `SWM4-DP.xml`: Polarizable four-site Drude model.
 
 - Guillaume Lamoureux, Alexander D. MacKerell and Benoît Roux, "A simple polarizable model of water based on classical Drude oscillators", *The Journal of Chemical Physics* **119**, pages 5185-5197 (2003). [doi:10.1063/1.1598191](https://doi.org/10.1063/1.1598191)
+
+## SWM4-Fw
+
+`SWM4-Fw.xml`: Flexible polarizable four-site Drude model, with quartic bond and angle potentials.
+
+- Xinyan Wang and Ying-Lung Steve Tse, "Flexible Polarizable Water Model Parameterized via Gaussian Process Regression", *Journal of Chemical Theory and Computation* **18**, pages 7155-7165 (2022). [doi:10.1021/acs.jctc.2c00529](https://doi.org/10.1021/acs.jctc.2c00529)
 
 ## SWM4-HLJ
 
@@ -123,6 +135,12 @@ The references of the force fields in this directory.
 `TIP4P-2005.xml`: Rigid four-site model TIP4P/2005.
 
 - J. L. F. Abascal and C. Vega, "A general purpose model for the condensed phases of water: TIP4P/2005", *The Journal of Chemical Physics* **123**, page 234505 (2005). [doi:10.1063/1.2121687](https://doi.org/10.1063/1.2121687)
+
+## TIP4P-Flex
+
+`TIP4P-Flex.xml`: Flexible four-site model, with Morse bonds and cross terms between the bonds and the angle. It needs a version of ACT that has the potential CROSS_BOND_ANGLES. Note that the M-site is at the correct distance from the oxygen but not exactly on the bisector of the molecule if the OH bonds do not have the same bond length.
+
+- C. P. Lawrence and J. L. Skinner, "Flexible TIP4P model for molecular dynamics simulation of liquid water", *Chemical Physics Letters* **372**, pages 842-847 (2003). [doi:10.1016/S0009-2614(03)00526-8](https://doi.org/10.1016/S0009-2614(03)00526-8)
 
 ## TIP4P-Ice
 
