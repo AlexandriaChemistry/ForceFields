@@ -58,6 +58,12 @@ The references of the force fields in this directory.
 
 - Francesco Paesani, Wei Zhang, David A. Case, Thomas E. Cheatham and Gregory A. Voth, "An accurate and simple quantum model for liquid water", *The Journal of Chemical Physics* **125**, page 184507 (2006). [doi:10.1063/1.2386157](https://doi.org/10.1063/1.2386157)
 
+## q-TIP4P-F
+
+`q-TIP4P-F.xml`: Flexible four-site model for simulations with quantum nuclei (path integrals), with the quartic expansion of a Morse potential for the bonds and the intermolecular parameters of TIP4P/2005.
+
+- Scott Habershon, Thomas E. Markland and David E. Manolopoulos, "Competing quantum effects in the dynamics of a flexible water model", *The Journal of Chemical Physics* **131**, page 024501 (2009). [doi:10.1063/1.3167790](https://doi.org/10.1063/1.3167790)
+
 ## SPC
 
 `SPC.xml`: Rigid three-site simple point charge model.
