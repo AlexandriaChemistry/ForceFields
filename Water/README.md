@@ -138,7 +138,7 @@ The references of the force fields in this directory.
 
 ## TIP4P-Flex
 
-`TIP4P-Flex.xml`: Flexible four-site model, with Morse bonds and cross terms between the bonds and the angle. It needs a version of ACT that has the potential CROSS_BOND_ANGLES.
+`TIP4P-Flex.xml`: Flexible four-site model, with Morse bonds and cross terms between the bonds and the angle. It needs a version of ACT that has the potential CROSS_BOND_ANGLES. Note that the M-site is at the correct distance from the oxygen but not exactly on the bisector of the molecule if the OH bonds do not have the same bond length.
 
 - C. P. Lawrence and J. L. Skinner, "Flexible TIP4P model for molecular dynamics simulation of liquid water", *Chemical Physics Letters* **372**, pages 842-847 (2003). [doi:10.1016/S0009-2614(03)00526-8](https://doi.org/10.1016/S0009-2614(03)00526-8)
 
