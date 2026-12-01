@@ -2,7 +2,7 @@
 <!DOCTYPE alexandria_chemistry.dtd PUBLIC "alexandria_chemistry.dtd" "alexandria_chemistry.dtd">
 <alexandria_chemistry>
   <option key="reference" value="doi:10.1021/j100308a038"/>
-  <version checksum="c176aee7e8b34d49ac79b3ee39f0699b" timestamp="2026-11-27 19:21:13"/>
+  <version checksum="d86c8cd790a4a045c9161da6432afe30" timestamp="2026-12-01 15:36:00"/>
   <particletypes>
     <option key="chargedistribution" value="Point"/>
     <option key="epsilonr" value="1"/>
@@ -50,7 +50,7 @@
     <combinationrule parameter="epsilon" rule="Geometric">
       <parameter type="exponent" unit="" value="0" uncertainty="0" minimum="0" maximum="0" ntrain="0" mutability="Fixed" nonnegative="no"/>
     </combinationrule>
-    <combinationrule parameter="sigma" rule="Geometric">
+    <combinationrule parameter="sigma" rule="Arithmetic">
       <parameter type="exponent" unit="" value="0" uncertainty="0" minimum="0" maximum="0" ntrain="0" mutability="Fixed" nonnegative="no"/>
     </combinationrule>
     <parameterlist identifier="ho">
